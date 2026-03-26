@@ -23,8 +23,8 @@
 
   <div class="developer-grid">
     <div class="developer-card">
-      <img src="assets/dev/john.png" alt="Bocar, John Carlo" class="dev-img">
-      <h3>Bocar, John Carlo</h3>
+      <img src="assets/dev/john.png" alt="None" class="dev-img">
+      <h3>None</h3>
       <div class="social-icons">
         <a href="#"><img src="assets/icons/facebook.png" alt="facebook icon" class="img-social-icons"></a>
         <a href="#"><img src="assets/icons/instagram.png" alt="instagram icon" class="img-social-icons"></a>
@@ -33,8 +33,8 @@
     </div>
 
     <div class="developer-card">
-      <img src="assets/dev/ralph.png" alt="Novillos, Ralph Allen" class="dev-img">
-      <h3>Novillos, Ralph Allen</h3>
+      <img src="assets/dev/ralph.png" alt="None" class="dev-img">
+      <h3>None</h3>
       <div class="social-icons">
         <a href="#"><img src="assets/icons/facebook.png" alt="facebook icon" class="img-social-icons" ></a>
         <a href="#"><img src="assets/icons/instagram.png" alt="instagram icon" class="img-social-icons"></a>
@@ -43,8 +43,8 @@
     </div>
 
     <div class="developer-card">
-      <img src="assets/dev/lenard.png" alt="Reyes, Vhon Lenard" class="dev-img">
-      <h3>Reyes, Vhon Lenard</h3>
+      <img src="assets/dev/lenard.png" alt="None" class="dev-img">
+      <h3>None</h3>
       <div class="social-icons">
         <a href="#"><img src="assets/icons/facebook.png" alt="facebook icon" class="img-social-icons"></a>
         <a href="#"><img src="assets/icons/instagram.png" alt="instagram icon" class="img-social-icons"></a>
